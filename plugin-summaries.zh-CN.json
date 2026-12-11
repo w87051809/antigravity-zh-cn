@@ -1,0 +1,15 @@
+{
+  "android-cli-plugin": "Android 开发所需的核心工具和知识。",
+  "chemistry": "查看分子、分子性质和相关化学数据。",
+  "chrome-devtools-plugin": "使用 Chrome DevTools 和 Puppeteer 自动化操作 Chrome、调试页面和分析性能。",
+  "cloudflare": "通过平台技能和一个 MCP 服务器，构建、部署和管理使用 Cloudflare Workers、存储和 AI 的应用。",
+  "genomics": "利用 AlphaGenome 和已有遗传学数据库查看遗传变异、基因调控和疾病关联资料。",
+  "gmail": "在 Gmail 中搜索、阅读、起草和发送邮件。",
+  "google-antigravity-sdk": "使用 Google Antigravity Python SDK 构建 AI 智能体。",
+  "mass-spectrometry": "串联质谱（MS/MS）分析工具，包括谱图预处理、GNPS 和 MoNA 谱库查询，以及分子式预测和碎片注释。",
+  "modern-web-guidance-plugin": "为现代 Web 开发整理的一组智能体技能。",
+  "science-overview": "了解 Antigravity 的科研功能和主要科研插件。",
+  "scientific-literature": "检索、汇总和审阅科研文献、临床试验与预印本。",
+  "structural-biology": "查看蛋白质序列、结构、功能、相互作用和通路的公开资料。",
+  "swarm": "使用多个智能体并行协作完成任务。"
+}

@@ -1,0 +1,25 @@
+# Local build outputs and vendor archives
+*.asar
+*.asar.*
+*.exe
+*.dll
+*.pdb
+*.msi
+*.lnk
+*.zip
+*.log
+/node_modules/
+/build/
+/dist/
+/backups/
+/交接日记.md
+
+# Local configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+.gemini/
+.codex/
