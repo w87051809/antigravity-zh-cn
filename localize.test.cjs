@@ -148,7 +148,34 @@ test('regression: shortcuts, advanced settings, and permission menu descriptions
   assert.equal(translate('Every command requires approval.'), 'Every command requires approval.');
 });
 
+test('regression: settings audit covers sandbox, fonts and labeled shortcut controls', () => {
+  for (const [source, expected] of Object.entries({
+    "Auto needs the terminal sandbox, which isn't available on this host.": '自动模式需要终端沙箱，本机目前不支持。',
+    'System UI': '系统界面字体',
+    'Background color picker': '选择背景色',
+    'Foreground color picker': '选择前景色',
+    'Accent color picker': '选择强调色',
+    'Shortcut Ctrl+K for Open Conversation Picker': '打开对话选择器的快捷键：Ctrl+K',
+    'Remove shortcut Ctrl+K for Open Conversation Picker': '移除「打开对话选择器」的快捷键 Ctrl+K',
+    'Add shortcut for Open Conversation Picker': '为「打开对话选择器」添加快捷键',
+    'Network secrets': '网络密钥',
+    'No global environment variables saved yet.': '尚未保存全局环境变量。',
+  })) assert.equal(translate(source, true), expected, source);
+  for (const s of ['Inter', 'Google Sans', 'Enter', 'Ctrl+Enter', 'Add shortcut for User custom command'])
+    assert.equal(translate(s, true), s);
+});
+
+test('regression: application menu localizes labels without changing version or shortcut', () => {
+  assert.equal(translate('Zoom'), '缩放');
+  assert.equal(translate('Version 2.39.0'), '版本 2.39.0');
+  assert.equal(translate('Open Command Palette Ctrl+Shift+P'), '打开命令面板 Ctrl+Shift+P');
+  assert.equal(translate('Version control'), 'Version control');
+});
+
 test('regression: voice tooltips preserve shortcuts', () => {
+  assert.equal(translate('Record Audio'), '录制音频');
+  assert.equal(translate('Record Audio Ctrl+M'), '录制音频 Ctrl+M');
+  assert.equal(translate('Stop Recording'), '停止录音');
   assert.equal(translate('Start Voice mode'), '启动语音模式');
   assert.equal(translate('Start Voice mode Ctrl+M'), '启动语音模式 Ctrl+M');
   assert.equal(translate('Exit Voice mode'), '退出语音模式');

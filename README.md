@@ -1,6 +1,6 @@
 # Antigravity 简体中文补丁
 
-这是 Google Antigravity App 的非官方 Windows 汉化补丁源码。当前为 r14，支持经过校验的 2.38.0 和 2.39.0 构建，不适用于 Antigravity IDE 或 Antigravity Tools。
+这是 Google Antigravity App 的非官方 Windows 汉化补丁源码。当前为 r18，支持经过校验的 2.38.0 和 2.39.0 构建，不适用于 Antigravity IDE 或 Antigravity Tools。
 
 覆盖首页、设置、反馈、对话右键菜单、系统托盘、插件市场，以及已收录的技能和插件简介。只替换界面文字，保留对话内容、快捷键、按钮动作和权限状态。新增或变更的英文文案可能尚未收录。
 
@@ -11,7 +11,7 @@
 在仓库目录下使用 Node.js 24 或更高版本。以 2.39.0 为例：
 
 ```powershell
-node build-asar.cjs app.original-2.39.0.asar app.zh-CN-2.39.0-r14.asar
+node build-asar.cjs app.original-2.39.0.asar app.zh-CN-2.39.0-r18.asar
 node --test localize.test.cjs native-menu.test.cjs
 ```
 

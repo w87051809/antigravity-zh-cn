@@ -35,6 +35,12 @@ fs.writeFileSync(market, '<!doctype html><meta charset="utf-8"><body>' +
   '<article data-message-id="example"><p>Featured</p></article>' + scriptFor('customizations'));
 fs.writeFileSync(fixture, '<!doctype html><meta charset="utf-8"><body>' +
   '<div role="dialog" aria-label="Settings"><input placeholder="Search settings">' +
+  '<h2>Account</h2><p>Manage your plan, credentials, and general preferences.</p>' +
+  '<h3>Enable telemetry</h3><p>When toggled on, Antigravity collects usage data to help Google enhance performance and features.</p>' +
+  '<button role="switch" aria-label="Enable telemetry" aria-checked="true"></button>' +
+  '<h3>Marketing emails</h3><p>Receive product updates, tips, and promotions from Google Antigravity via email.</p>' +
+  '<h3>Hide name and email</h3><p>Hide your name, email, and profile photo from the greeting, settings, and feedback screens.</p>' +
+  '<h3>Email</h3><p>account@example.invalid</p><p>By using this app, you agree to its <a href="https://example.invalid/terms">Terms of Service</a></p>' +
   '<h2>Models &amp; Usage</h2><p id="description">Add <a href="https://aistudio.google.com/apikey">your Google AI Studio key</a> to use Gemini models at API pricing for chats on this computer.</p>' +
   '<p>Available AI credits: 0</p><p>Plugin: cloudflare</p><h3>agents-sdk</h3>' +
   '<input type="password" placeholder="Enter API key" value="fixture-only" aria-label="Gemini API key">' +
@@ -57,25 +63,42 @@ fs.writeFileSync(fixture, '<!doctype html><meta charset="utf-8"><body>' +
   '<p>99%</p><section><h2>Layout Controls</h2><p>Toggle Side Panel</p><kbd>Ctrl + Shift + B</kbd></section></div>' +
   '<article data-message-id="example"><p>Models &amp; Usage</p><h2>CLI Project</h2><p>' + escape(entry[0]) + '</p></article>' +
   '<main><h1>Welcome back, <span>Example User</span>. Where should we pick up?</h1>' +
+  '<h2>Good to see you, <span>Example User</span>. What\'s next?</h2>' +
+  '<h2>Good to see you. What\'s next?</h2>' +
+  '<h2>Hey <span>Example User</span>, what should we build today?</h2>' +
+  '<h2>Hey Example User, what should we build today?</h2>' +
+  '<section aria-label="Announcements and tips"><button aria-label="Hide Seasonal Touches"></button></section>' +
+  '<button aria-label="More actions"></button><button aria-label="Application Menu"></button>' +
+  '<button aria-label="Where the agent runs, current: This Computer"></button>' +
+  '<button aria-label="Select project, current: Roadmap  Q4"></button>' +
+  '<button aria-label="Select project, current: No Project"></button>' +
+  '<button aria-label="Select model, current: Gemini 4 Neon High"></button>' +
+  '<button aria-label="Add context"></button><button aria-label="Record voice memo"></button>' +
+  '<div role="combobox" contenteditable="true" aria-label="Message input">Original message</div>' +
+  '<ul role="listbox" aria-label="Typeahead menu"></ul>' +
   '<button>This Computer</button><button>No Project</button>' +
   '<button aria-label="Agent permissions preset selector, current: Turbo"><span>Turbo</span></button>' +
   '<button aria-label="Start Voice mode" aria-pressed="false" title="Start Voice mode"><svg></svg></button>' +
   '<button aria-labelledby="voice-label" aria-pressed="false"><svg></svg></button><span id="voice-label" hidden>Start Voice mode</span>' +
   '<div contenteditable="true" data-placeholder="Ask anything, @ to mention, / for actions">Existing draft</div>' +
   '<div aria-hidden="true">Ask anything, @ to mention, / for actions</div>' +
+  '<div>Ask anything, @ to mention, / for actions</div>' +
+  '<div contenteditable="true"><span contenteditable="false">Ask anything, @ to mention, / for actions</span><p>Existing draft</p></div>' +
   '<textarea aria-placeholder="Ask anything, @ to mention, / for actions"></textarea>' +
   '<div contenteditable="true"><p data-placeholder="Ask anything, @ to mention, / for actions">Ask anything, @ to mention, / for actions</p></div></main>' +
   '<article data-message-id="home-example"><p>Welcome back, Example User. Where should we pick up?</p><button>No Project</button></article>' +
+  '<article data-message-id="greeting-example"><h2>Good to see you, Example User. What\'s next?</h2><button aria-label="More actions"></button></article>' +
   scriptFor('') + '<script>' +
   'setTimeout(()=>{ const menu=document.createElement("section");menu.setAttribute("role","menu");' +
-  'menu.innerHTML=\'<div role="menuitem"><span>New Conversation</span><kbd>Ctrl+N</kbd></div><div role="menuitem">Create Project</div><div role="menuitem"><span>Command Palette</span><kbd>Ctrl+Shift+P</kbd></div>\';' +
+  'menu.innerHTML=\'<div role="menuitem"><span>New Conversation</span><kbd>Ctrl+N</kbd></div><div role="menuitem">Create Project</div><div role="menuitem"><span>Open Command Palette</span><kbd>Ctrl+Shift+P</kbd></div><div role="menuitem">Zoom</div><div role="group">Version 2.39.0</div>\';' +
   'document.body.appendChild(menu); const popup=document.createElement("section");popup.setAttribute("role","listbox");' +
   'popup.innerHTML=\'<div role="option" aria-selected="true"><div>Turbo</div><div>Run all commands without restrictions.</div></div><div role="option" aria-selected="false"><div>Request Review</div><div>Every command requires approval.</div></div>\';' +
   'document.body.appendChild(popup); const homeMenu=document.createElement("section");homeMenu.setAttribute("data-state","open");' +
   'homeMenu.innerHTML=\'<p>Local Permissions</p><button aria-pressed="false"><span>Request Review</span><span>Every command requires approval.</span></button><button aria-pressed="true"><span>Turbo</span><span>From settings</span><span>Run all commands without restrictions.</span></button><p>Auto needs the terminal sandbox, which isn&#39;t available on this host.</p>\';' +
   'document.body.appendChild(homeMenu); const tooltip=document.createElement("section");tooltip.setAttribute("role","tooltip");' +
   'tooltip.innerHTML=\'<span>Select Model</span><kbd>Ctrl+/</kbd>\';document.body.appendChild(tooltip);' +
-  'const voice=document.createElement("section"); voice.setAttribute("role","tooltip"); voice.textContent="Start Voice mode"; document.body.appendChild(voice);}, 10);</script>');
+  'const voice=document.createElement("section"); voice.setAttribute("role","tooltip"); voice.textContent="Start Voice mode"; document.body.appendChild(voice);' +
+  'const record=document.createElement("section"); record.setAttribute("role","tooltip"); record.innerHTML="<span>Record Audio</span><kbd>Ctrl+M</kbd>"; document.body.appendChild(record);}, 10);</script>');
 
 function render(file, profile) {
 const result = spawnSync(chrome, ['--headless', '--disable-gpu', '--no-first-run',
@@ -90,8 +113,15 @@ const body = render(fixture, 'profile') + render(market, 'market-profile');
 for (const fragment of [
   '<span>新建对话</span><kbd>Ctrl+N</kbd>',
   '>创建项目</div>',
-  '<span>命令面板</span><kbd>Ctrl+Shift+P</kbd>',
+  '<span>打开命令面板</span><kbd>Ctrl+Shift+P</kbd>',
+  '<div role="menuitem">缩放</div><div role="group">版本 2.39.0</div>',
   '<h2>模型与用量</h2>',
+  '<h2>账号</h2><p>管理你的套餐、登录凭据和常用设置。</p>',
+  '<h3>发送使用数据</h3><p>开启后，Antigravity 会收集使用数据，帮助 Google 改进性能和功能。</p>',
+  '<button role="switch" aria-label="发送使用数据" aria-checked="true"></button>',
+  '<h3>营销邮件</h3><p>通过电子邮件接收 Google Antigravity 的产品更新、使用技巧和促销信息。</p>',
+  '<h3>隐藏姓名和邮箱</h3><p>在首页问候、设置和反馈页面隐藏你的姓名、邮箱和头像。</p>',
+  '<h3>邮箱</h3><p>account@example.invalid</p><p>使用本应用即表示你同意其 <a href="https://example.invalid/terms">服务条款</a></p>',
   '<a href="https://aistudio.google.com/apikey">你的 Google AI Studio 密钥</a>',
   '即可在本机对话中按 API 价格使用 Gemini 模型。',
   '<p>可用 AI 点数：0</p>', '<p>插件：cloudflare</p>', '<h3>agents-sdk</h3>',
@@ -119,16 +149,33 @@ for (const fragment of [
   '<a href="https://example.invalid/legal">法律帮助</a>',
   '<article data-message-id="example"><p>Models &amp; Usage</p><h2>CLI Project</h2><p>' + escape(entry[0]) + '</p></article>',
   '<h1>欢迎回来，<span>Example User</span>。我们从哪里继续？</h1>',
+  '<h2>很高兴见到你，<span>Example User</span>。接下来做什么？</h2>',
+  '<h2>很高兴见到你。接下来做什么？</h2>',
+  '<h2>你好，<span>Example User</span>。今天想做什么？</h2>',
+  '<h2>你好，Example User。今天想做什么？</h2>',
+  '<section aria-label="公告和提示"><button aria-label="隐藏节日装饰"></button></section>',
+  '<button aria-label="更多操作"></button><button aria-label="应用菜单"></button>',
+  '<button aria-label="智能体运行位置，当前：本机"></button>',
+  '<button aria-label="选择项目，当前：Roadmap  Q4"></button>',
+  '<button aria-label="选择项目，当前：未选择项目"></button>',
+  '<button aria-label="选择模型，当前：Gemini 4 Neon High"></button>',
+  '<button aria-label="添加上下文"></button><button aria-label="录制语音备忘录"></button>',
+  '<div role="combobox" contenteditable="true" aria-label="消息输入框">Original message</div>',
+  '<ul role="listbox" aria-label="输入建议菜单"></ul>',
+  '<article data-message-id="greeting-example"><h2>Good to see you, Example User. What\'s next?</h2><button aria-label="More actions"></button></article>',
   '<button>本机</button><button>未选择项目</button>',
   '<button aria-label="智能体权限预设，当前：极速"><span>极速</span></button>',
   '<button aria-label="启动语音模式" aria-pressed="false" title="启动语音模式"><svg></svg></button>',
   '<button aria-labelledby="voice-label" aria-pressed="false"><svg></svg></button><span id="voice-label" hidden="">启动语音模式</span>',
   '<div contenteditable="true" data-placeholder="输入问题，@ 引用内容，/ 查看操作">Existing draft</div>',
   '<div aria-hidden="true">输入问题，@ 引用内容，/ 查看操作</div>',
+  '<div>输入问题，@ 引用内容，/ 查看操作</div>',
+  '<div contenteditable="true"><span contenteditable="false">输入问题，@ 引用内容，/ 查看操作</span><p>Existing draft</p></div>',
   '<textarea aria-placeholder="输入问题，@ 引用内容，/ 查看操作"></textarea>',
   '<div contenteditable="true"><p data-placeholder="输入问题，@ 引用内容，/ 查看操作">Ask anything, @ to mention, / for actions</p></div>',
   '<section role="tooltip"><span>选择模型</span><kbd>Ctrl+/</kbd></section>',
   '<section role="tooltip">启动语音模式</section>',
+  '<section role="tooltip"><span>录制音频</span><kbd>Ctrl+M</kbd></section>',
   '<main id="market"><h1>自定义</h1><button role="tab" aria-selected="true">插件市场</button><input placeholder="搜索自定义项…" value="draft query">',
   '文件夹「chrome-devtools-plugin」中已安装另一个插件。请先卸载该插件，再安装「Chrome DevTools」。',
   '<article><p>精选</p><h2>Notion</h2><p>将 Antigravity 连接到 Notion 工作区，可使用 Notion MCP 服务及研究、文档、会议准备、编写规格和跟踪进度等技能。</p><button data-action="install">添加</button><button>详情</button></article>',

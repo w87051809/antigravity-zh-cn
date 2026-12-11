@@ -35,7 +35,7 @@ internal static class InstallerTests
             }
             catch (InvalidOperationException) { }
             Check(Installer.Hash(test) == package.Original, "Package changed after failed validation");
-            var previous = Path.Combine(data, "app.zh-CN-" + version + "-r13.asar");
+            var previous = Path.Combine(data, "app.zh-CN-" + version + "-r17.asar");
             var upgrade = Path.Combine(scratch, version + "-upgrade.asar");
             File.Copy(previous, upgrade, false);
             Check(Installer.Hash(upgrade) == package.PreviousChinese, "Previous checksum differs");

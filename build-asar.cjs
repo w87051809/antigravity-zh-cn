@@ -11,7 +11,7 @@ const supported = new Map([
   ['5648860bfb7c4ed5fca02c94a1f5bc3b373efd906c9b91f11eeab5b605610677', '2.39.0'],
 ]);
 const target = 'dist/preload.js';
-const marker = '/* Antigravity local display translation zh-CN r14 */';
+const marker = '/* Antigravity local display translation zh-CN r18 */';
 const sha256 = value => crypto.createHash('sha256').update(value).digest('hex');
 const nativePatches = new Map([
   ['dist/ipcHandlers.js', patchContextMenu],

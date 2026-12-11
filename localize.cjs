@@ -13,19 +13,25 @@
     'Sidebar': '侧栏', 'Create New Project': '新建项目',
     'Customize Sidebar': '自定义侧栏', 'Archive conversation': '归档对话',
     'New Project': '新建项目', 'Open Folder': '打开文件夹',
-    'More options': '更多选项', 'Restart to Update': '重启以更新',
+    'More options': '更多选项', 'More actions': '更多操作', 'Application Menu': '应用菜单',
+    'Restart to Update': '重启以更新',
     'Restart to Update →': '重启以更新 →', 'Check for Updates': '检查更新',
     'About Antigravity': '关于 Antigravity', 'Quit': '退出',
     'Toggle Sidebar': '切换侧栏', 'Show Sidebar': '显示侧栏', 'Hide Sidebar': '隐藏侧栏',
     'Close': '关闭', 'Minimize': '最小化', 'Maximize': '最大化',
     'Restore': '还原窗口', 'Back': '返回', 'Forward': '前进',
-    'Zoom In': '放大', 'Zoom Out': '缩小', 'Actual Size': '实际大小',
+    'Zoom': '缩放', 'Zoom In': '放大', 'Zoom Out': '缩小', 'Actual Size': '实际大小',
     'Rename': '重命名', 'Archive': '归档', 'Pin': '置顶', 'Unpin': '取消置顶',
     'Copy link': '复制链接', 'Conversation actions': '对话操作',
     'Outside of Project': '未归入项目', 'Not in Project': '未归入项目',
     'Ask anything, @ to mention, / for actions': '输入问题，@ 引用内容，/ 查看操作',
     'Select Model': '选择模型',
     'Start Voice mode': '启动语音模式', 'Start Voice Mode': '启动语音模式',
+    'Record Audio': '录制音频', 'Stop Recording': '停止录音',
+    'Record voice memo': '录制语音备忘录', 'Add context': '添加上下文',
+    'Message input': '消息输入框', 'Typeahead menu': '输入建议菜单',
+    'Announcements and tips': '公告和提示',
+    'Hide Seasonal Touches': '隐藏节日装饰', 'Show Seasonal Touches': '显示节日装饰',
     'Exit Voice mode': '退出语音模式', 'Exit Voice Mode': '退出语音模式',
     'Stop Voice mode': '退出语音模式', 'End Voice mode': '退出语音模式',
     'Mute microphone': '将麦克风静音', 'Unmute microphone': '取消麦克风静音',
@@ -36,7 +42,7 @@
     'Select Environment': '选择运行环境', 'Select an environment': '选择运行环境',
     'Send message': '发送消息', 'Stop generating': '停止生成',
     'New Project...': '新建项目…', 'Create Project': '创建项目', 'Open Project': '打开项目',
-    'Command Palette': '命令面板', 'Close Tab': '关闭标签页',
+    'Command Palette': '命令面板', 'Open Command Palette': '打开命令面板', 'Close Tab': '关闭标签页',
     'Go Back': '后退', 'Go Forward': '前进', 'New Tab': '新建标签页',
     'Reopen Closed Tab': '重新打开已关闭的标签页',
     'Open Recent': '打开最近使用的项目', 'Close Project': '关闭项目',
@@ -73,6 +79,15 @@
     'Shortcuts': '快捷键', 'Notifications': '通知', 'Models': '模型',
     'Environment': '环境', 'Browser': '浏览器', 'Projects': '项目',
     'Conversations': '对话', 'Give Feedback': '提供反馈', 'Account': '账号',
+    'Manage your plan, credentials, and general preferences.': '管理你的套餐、登录凭据和常用设置。',
+    'Enable telemetry': '发送使用数据',
+    'When toggled on, Antigravity collects usage data to help Google enhance performance and features.': '开启后，Antigravity 会收集使用数据，帮助 Google 改进性能和功能。',
+    'Marketing emails': '营销邮件',
+    'Receive product updates, tips, and promotions from Google Antigravity via email.': '通过电子邮件接收 Google Antigravity 的产品更新、使用技巧和促销信息。',
+    'Hide name and email': '隐藏姓名和邮箱',
+    'Hide your name, email, and profile photo from the greeting, settings, and feedback screens.': '在首页问候、设置和反馈页面隐藏你的姓名、邮箱和头像。',
+    'Email': '邮箱', 'Terms of Service': '服务条款',
+    'By using this app, you agree to its': '使用本应用即表示你同意其',
     'Feedback Type': '反馈类型', 'Bug Report': '问题报告',
     'Feature Request': '功能建议', 'Auth and Billing': '登录与账单',
     'Remote Control Issue': '远程控制问题', 'General Feedback': '其他反馈',
@@ -109,6 +124,7 @@
     'Controls the actions the agent can take.': '控制智能体可以执行的操作。',
     'Controls permissions for remote conversations.': '控制远程对话的权限。',
     "Default and Auto need the terminal sandbox, which isn't available on this host.": '默认和自动模式需要终端沙箱，本机目前不支持。',
+    "Auto needs the terminal sandbox, which isn't available on this host.": '自动模式需要终端沙箱，本机目前不支持。',
     'Tool permissions': '工具权限', 'Network access rules': '网络访问规则',
     'Modify permissions for file, terminal, and MCP tools.': '修改文件、终端和 MCP 工具的权限。',
     'Configure allowed and denied URLs for reading.': '设置允许和禁止读取的网址。',
@@ -171,7 +187,9 @@
     'Chat': '聊天', 'Conversation steps': '对话步骤',
     'Choose how much detail is shown during a conversation.': '选择对话中显示的步骤详细程度。',
     'Verbose': '详细', 'Contrast': '对比度', 'Strong': '高',
-    'Font': '字体', 'Seasonal touches': '节日装饰',
+    'Font': '字体', 'System UI': '系统界面字体', 'Seasonal touches': '节日装饰',
+    'Background color picker': '选择背景色', 'Foreground color picker': '选择前景色',
+    'Accent color picker': '选择强调色',
     'Small holiday details through Jan 1': '显示节日装饰至 1 月 1 日',
     'Dark Theme': '深色主题', 'Light Theme': '浅色主题',
     'Preset': '预设', 'Default Dark': '默认深色', 'Default Light': '默认浅色',
@@ -196,7 +214,7 @@
     'Keyboard shortcuts for quick navigation and control.': '使用快捷键快速导航和操作。',
     'Search shortcuts': '搜索快捷键', 'Search shortcuts...': '搜索快捷键…',
     'Navigation': '导航', 'Open Conversation Picker': '打开对话选择器',
-    'Open File Search': '打开文件搜索', 'Open Command Palette': '打开命令面板',
+    'Open File Search': '打开文件搜索',
     'Move Conversation Up': '上移对话', 'Move Conversation Down': '下移对话',
     'Pin / Unpin Conversation': '置顶／取消置顶对话', 'Archive This Conversation': '归档当前对话',
     'Previous Side Panel Tab': '上一个侧面板标签页', 'Next Side Panel Tab': '下一个侧面板标签页',
@@ -274,6 +292,13 @@
     'Built-in Browser': '内置浏览器', 'Built-in browser': '内置浏览器',
     'Browser history': '浏览历史', 'Browser Settings': '浏览器设置',
     'Environment Variables': '环境变量', 'Environment variables': '环境变量',
+    'Configure global network secrets and environment variables for your remote environments.': '配置远程环境共用的网络密钥和环境变量。',
+    'Network secrets': '网络密钥',
+    'Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.': '密钥不会暴露给运行环境。只有向允许的主机发出请求时，代理才会附加这些密钥。',
+    'No global network secrets saved yet.': '尚未保存全局网络密钥。',
+    'Available directly inside your environment. Code running in the environment can read these values.': '这些变量在运行环境中直接可用，其中运行的代码可以读取变量值。',
+    'No global environment variables saved yet.': '尚未保存全局环境变量。',
+    'Add network secret': '添加网络密钥', 'Add environment variable': '添加环境变量',
     'Add variable': '添加变量', 'Variable name': '变量名',
     'Name': '名称', 'Value': '值', 'Description': '说明', 'Path': '路径',
     'Project settings': '项目设置', 'Folders': '文件夹',
@@ -363,19 +388,36 @@
   const permissionControl = '[aria-label="智能体权限预设"],[aria-label^="智能体权限预设，当前："],[aria-label="Agent permissions preset selector"],[aria-label^="Agent permissions preset selector, current:"]';
   const popup = '[role="dialog"],[role="listbox"],[role="menu"],[data-popup-open], [data-state="open"]';
   const userContent = 'article,[data-message-id],[data-testid*="message"]';
-  const welcome = /^Welcome back(?:, (.+?))?\.\s*Where should we pick up\?$/;
-  const welcomeTail = '. Where should we pick up?';
+  const greetings = [
+    { start: 'Welcome back', join: ', ', tail: '. Where should we pick up?', zh: '欢迎回来', next: '我们从哪里继续？' },
+    { start: 'Good to see you', join: ', ', tail: ". What's next?", zh: '很高兴见到你', next: '接下来做什么？' },
+    { start: 'Hey', join: ' ', tail: ', what should we build today?', zh: '你好', next: '今天想做什么？' },
+  ];
+  const contextualControls = new Map([
+    ['Where the agent runs', ['智能体运行位置', 'This Computer']],
+    ['Select project', ['选择项目', 'No Project']],
+    ['Select model', ['选择模型']],
+  ]);
+  function greetingSpec(text) {
+    const key = text.trim();
+    return greetings.find(({ start, join, tail, zh }) =>
+      (key.startsWith(start + join) || key === start + tail || key.startsWith(zh + '，')) &&
+      key.endsWith(tail));
+  }
   function displayText(source, inSettings, inPermissions, greeting, inMarketplace) {
     const raw = source.trim();
     const key = raw.replace(/\s+/g, ' ');
     if (greeting) {
-      const match = welcome.exec(key);
-      if (match) return match[1] ? '欢迎回来，' + match[1] + '。我们从哪里继续？' : '欢迎回来。我们从哪里继续？';
-      if (key === 'Welcome back,') return '欢迎回来，';
-      if (raw.startsWith('Welcome back, ') && !raw.endsWith('?')) return raw.replace('Welcome back, ', '欢迎回来，');
-      if (key === welcomeTail) return '。我们从哪里继续？';
-      if (raw.endsWith(welcomeTail)) return raw.slice(0, -welcomeTail.length) + '。我们从哪里继续？';
-      if (key === 'Where should we pick up?') return '我们从哪里继续？';
+      const { start, join, tail, zh, next } = greeting;
+      const prefix = start + join;
+      let value = source;
+      if (raw === start + tail) value = source.replace(raw, () => zh + '。' + next);
+      else if (raw === prefix.trimEnd()) return zh + '，';
+      else if (raw.startsWith(prefix)) value = source.replace(prefix, () => zh + '，');
+      const trimmed = value.trimEnd();
+      if (trimmed.endsWith(tail))
+        return trimmed.slice(0, -tail.length) + '。' + next + value.slice(trimmed.length);
+      if (value !== source) return value;
     }
     if (inPermissions) {
       const preset = /^Agent permissions preset selector(?:, current: (.+))?$/.exec(key);
@@ -391,12 +433,33 @@
     const key = raw.replace(/\s+/g, ' ');
     let value = (inSettings && settings.get(key)) || chrome.get(key);
     if (!value) {
+      const match = /^(.+?), current: (.+)$/.exec(raw);
+      const selector = match && contextualControls.get(match[1]);
+      if (selector) value = selector[0] + '，当前：' + (match[2] === selector[1] ? chrome.get(match[2]) : match[2]);
+    }
+    if (!value) {
       const count = /^Show ([\d,]+) More$/i.exec(key);
       if (count) value = '再显示 ' + count[1] + ' 项';
+      const version = /^Version (\d+\.\d+\.\d+(?:[.-][\w.-]+)?)$/.exec(key);
+      if (version) value = '版本 ' + version[1];
       const shortcut = /^(.+?)(\s*)((?:(?:Ctrl|Alt|Shift|Cmd|Win)\s*\+\s*)+[\w\[\]↑↓←→/,.;='-]+)$/.exec(raw);
       if (shortcut) {
         const label = (inSettings && settings.get(shortcut[1])) || chrome.get(shortcut[1]);
         if (label) value = label + shortcut[2] + shortcut[3];
+      }
+    }
+    if (!value && inSettings) {
+      const shortcutControl = /^(Shortcut|Remove shortcut) (\S+) for (.+)$/.exec(key);
+      if (shortcutControl) {
+        const [, action, chord, name] = shortcutControl;
+        const label = settings.get(name) || chrome.get(name);
+        if (label) value = action === 'Shortcut' ? label + '的快捷键：' + chord :
+          '移除「' + label + '」的快捷键 ' + chord;
+      }
+      const addShortcut = /^Add shortcut for (.+)$/.exec(key);
+      if (addShortcut) {
+        const label = settings.get(addShortcut[1]) || chrome.get(addShortcut[1]);
+        if (label) value = '为「' + label + '」添加快捷键';
       }
     }
     if (!value && inSettings) {
@@ -479,6 +542,7 @@
   }
   const composerPrompt = 'Ask anything, @ to mention, / for actions';
   const overlay = '[aria-hidden="true"],[data-placeholder],[class*="placeholder"],[class*="Placeholder"]';
+  const promptText = 'div,span,p,[contenteditable="false"]';
   const tip = '[role="tooltip"]';
   const referencedLabels = '[aria-labelledby],[aria-describedby]';
   function localizeControlReferences(control) {
@@ -497,8 +561,7 @@
   function update(el, root, permissionPopups, onHome, marketRoot) {
     const outsideUserContent = !el.closest(userContent + ',a[href^="/c/"]');
     const mainHeading = onHome && outsideUserContent && el.closest('main h1,main h2,main [role="heading"],h1,h2,[role="heading"]');
-    const greeting = Boolean(mainHeading && (welcome.test(mainHeading.textContent.trim().replace(/\s+/g, ' ')) ||
-      mainHeading.textContent.startsWith('欢迎回来，') && mainHeading.textContent.includes('Where should we pick up?')));
+    const greeting = mainHeading && greetingSpec(mainHeading.textContent);
     const permissionPopup = outsideUserContent && permissionPopups.some(item => item.contains(el));
     const inPermissions = Boolean(outsideUserContent && (permissionPopup || el.closest(permissionControl)));
     const safePlaceholder = outsideUserContent && !el.closest('iframe,webview') &&
@@ -507,12 +570,18 @@
     const inMarketplace = Boolean(marketRoot?.contains(el) && !inSettings &&
       !el.closest('[data-message-id],[data-testid*="message"],nav,aside'));
     const isTooltip = outsideUserContent && Boolean(el.closest(tip));
-    const isComposerOverlay = outsideUserContent && el.matches(overlay) &&
+    const editable = el.closest('[contenteditable]');
+    const isComposerOverlay = outsideUserContent &&
+      (!editable || editable.getAttribute('contenteditable') === 'false') &&
+      (el.matches(overlay) || (onHome && el.matches(promptText))) &&
+      el.childNodes.length === 1 && el.firstChild.nodeType === Node.TEXT_NODE &&
       el.textContent.trim().replace(/\s+/g, ' ') === composerPrompt;
     const settingsPopup = Boolean(root && !inSettings && el.closest('[role="listbox"],[role="menu"],[role="tooltip"]'));
-    if (el.closest(excluded) && !safePlaceholder && !(inSettings && el.matches('input,textarea'))) return;
+    if (el.closest(excluded) && !safePlaceholder && !isComposerOverlay && !(inSettings && el.matches('input,textarea'))) return;
     if (outsideUserContent && el.matches(referencedLabels)) localizeControlReferences(el);
-    if (inSettings || settingsPopup || inPermissions || inMarketplace || isTooltip || outsideUserContent && chromeControl(el)) {
+    const chromeRegion = outsideUserContent && el.matches('[aria-label="Announcements and tips"],[role="listbox"][aria-label="Typeahead menu"]');
+    if (inSettings || settingsPopup || inPermissions || inMarketplace || isTooltip ||
+      outsideUserContent && chromeControl(el) || chromeRegion) {
       for (const attr of attrs) {
         const before = el.getAttribute(attr);
         if (before === null) continue;
@@ -520,12 +589,13 @@
         if (before !== after) el.setAttribute(attr, after);
       }
     } else if (safePlaceholder) {
-      for (const attr of ['data-placeholder', 'aria-placeholder', 'placeholder']) {
+      for (const attr of ['data-placeholder', 'aria-placeholder', 'placeholder', 'aria-label']) {
         const before = el.getAttribute(attr);
-        if (before != null && chrome.has(before.trim())) el.setAttribute(attr, translate(before));
+        if (before != null && (attr === 'aria-label' ? before === 'Message input' : chrome.has(before.trim())))
+          el.setAttribute(attr, translate(before));
       }
     }
-    if ((!outsideUserContent && !inMarketplace) || el.closest(excluded) ||
+    if ((!outsideUserContent && !inMarketplace) || (!isComposerOverlay && el.closest(excluded)) ||
       !(greeting || isComposerOverlay || ((inSettings || settingsPopup || inPermissions || inMarketplace || isTooltip) &&
         el.matches(labels + ',' + controls + ',' + tip + ',[role="alert"]')) || chromeControl(el))) return;
     if (el.closest('a[href^="/c/"]')) return;
@@ -568,6 +638,15 @@
         if (!root?.contains(el) && (chromeControl(child) || child.matches(permissionControl) ||
           child.matches('h1,h2,[role="heading"]') && onHome || child.closest('[role="listbox"],[role="menu"],[role="tooltip"]')))
           for (const label of child.querySelectorAll('span,div')) update(label, root, permissionPopups, onHome, marketRoot);
+      }
+      if (onHome && !root?.contains(el) && !el.closest(userContent)) {
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        while (walker.nextNode()) {
+          const text = walker.currentNode;
+          if (text.nodeValue.trim() === composerPrompt && text.parentElement) {
+            update(text.parentElement, root, permissionPopups, onHome, marketRoot);
+          }
+        }
       }
     }
     for (const item of permissionPopups) {
